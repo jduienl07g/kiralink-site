@@ -119,7 +119,7 @@ export default function App() {
         <Logo />
         <nav id="main-navigation" className={menuOpen ? 'main-nav is-open' : 'main-nav'} aria-label="メインナビゲーション">
           <div className="nav-intro"><Icon name="star" size={17} /><span>きみとつながる、物語の入り口。</span></div>
-          {[['NEWS', 'news'], ['ABOUT', 'about'], ['MEMBER', 'members'], ['MUSIC', 'music']].map(([name, id], index) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span className="nav-number">0{index + 1}</span>{name}<span className="nav-dot" /></a>)}
+          {[['NEWS', 'news'], ['ABOUT', 'about'], ['MUSIC', 'music']].map(([name, id], index) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span className="nav-number">0{index + 1}</span>{name}<span className="nav-dot" /></a>)}
           <button className="fanclub-button" onClick={() => { setMenuOpen(false); fanclub(); }}><Icon name="star" size={14} /> FANCLUB <Icon name="arrow" size={16} /></button>
         </nav>
         <button className="menu-toggle" aria-label={menuOpen ? 'メニューを閉じる' : 'メニューを開く'} aria-expanded={menuOpen} aria-controls="main-navigation" onClick={() => setMenuOpen(!menuOpen)}><span className="menu-jewel"><Icon name="star" size={11} /></span><Icon name={menuOpen ? 'close' : 'menu'} /><small>{menuOpen ? 'CLOSE' : 'MENU'}</small></button>
