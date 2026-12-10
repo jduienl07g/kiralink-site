@@ -128,7 +128,7 @@ export default function App() {
       <main>
         <section className="hero" aria-labelledby="hero-heading">
           <Sparkles count={26} />
-          <div className="hero-art"><picture><source media="(max-width: 760px)" srcSet="/images/kiralink-mobile.png" width={1024} height={1536} /><img src="/images/kiralink-wide.png" alt="6つの個性がつながる「きらりんく！」の集合ビジュアル" fetchPriority="high" width={1536} height={1024} /></picture></div>
+          <div className="hero-art"><picture><source media="(max-width: 760px)" srcSet="/images/kiralink-mobile.webp" width={1024} height={1536} /><img src="/images/kiralink-wide.webp" alt="6つの個性がつながる「きらりんく！」の集合ビジュアル" fetchPriority="high" width={1536} height={1024} /></picture></div>
           <span className="hero-star star-one">✦</span><span className="hero-star star-two">✧</span>
           <div className="hero-copy">
             <p className="eyebrow"><span /> SIX COLORS, ONE HEART.</p>
@@ -181,7 +181,7 @@ export default function App() {
 
         <section id="music" className="music-section section-wrap">
           <Sparkles count={16} />
-          <div className="album-art"><img src="/images/kirameki-link-jacket-wide.png" alt="きらりんく！ 1st Digital Single「きらめきリンク」ジャケット。余白を広く取った6人の集合イラスト。" loading="lazy" /><span className="album-caption">THE FIRST CHAPTER — 2027.01.01</span></div>
+          <div className="album-art"><img src="/images/kirameki-link-jacket-wide.webp" alt="きらりんく！ 1st Digital Single「きらめきリンク」ジャケット。余白を広く取った6人の集合イラスト。" loading="lazy" /><span className="album-caption">THE FIRST CHAPTER — 2027.01.01</span></div>
           <div className="music-info"><p className="eyebrow">OUR FIRST MELODY</p><h2>MUSIC<span>!</span></h2><span className="release-label">1st DIGITAL SINGLE</span><h3>きらめきリンク</h3><p>新しい時代に…きみと僕たちをつなぐ、はじまりのメロディ。</p><p className="release-date">2027.01.01 RELEASE</p><button className="pill-button primary-button" onClick={() => openNews(news[1])}>RELEASE INFO <span><Icon name="arrow" size={18} /></span></button></div>
         </section>
 

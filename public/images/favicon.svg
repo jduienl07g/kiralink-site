@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kiralink six-colour sparkle favicon">
+  <defs>
+    <linearGradient id="background" x1="8" y1="5" x2="57" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="1" stop-color="#F4FAF7"/>
+    </linearGradient>
+    <linearGradient id="rainbow-sparkle" x1="12" y1="13" x2="53" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A88AD8"/>
+      <stop offset="0.20" stop-color="#F1A16F"/>
+      <stop offset="0.40" stop-color="#F2CF68"/>
+      <stop offset="0.60" stop-color="#E99BB9"/>
+      <stop offset="0.80" stop-color="#83C9B0"/>
+      <stop offset="1" stop-color="#78AEDD"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#background)"/>
+  <path d="M31.5 9.5
+           C34.4 23 39 27.6 53.5 30.5
+           C39 33.4 34.4 38 31.5 54.5
+           C28.6 38 24 33.4 9.5 30.5
+           C24 27.6 28.6 23 31.5 9.5Z"
+        fill="url(#rainbow-sparkle)"/>
+  <path d="M47 9
+           C48 13.2 49.8 15 54 16
+           C49.8 17 48 18.8 47 23
+           C46 18.8 44.2 17 40 16
+           C44.2 15 46 13.2 47 9Z"
+        fill="#F2CF68"/>
+  <circle cx="14.5" cy="46.5" r="2.8" fill="#E99BB9"/>
+  <circle cx="49.5" cy="47" r="2" fill="#78AEDD"/>
+  <circle cx="17.5" cy="17" r="1.5" fill="#83C9B0"/>
+</svg>
